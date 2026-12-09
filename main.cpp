@@ -12,12 +12,16 @@ int main()
 	int 	   count  = 0;
 	char	   fileName[] = "persons.txt";
 
+	cout << "Welcome to my Citizen’s Database." << endl;
+	cout << "\nHere is your list so far:" << endl;
+
 	populatePersons(list, count, fileName);
 	printPersons(list, count);
 
-	//call your functions here to do what is required.
-	
+	if(addPerson(list, count) == true) {
+		cout << "\nAfter adding a person, the list is:" << endl;
+		printPersons(list, count);
+	}
+	cout << "\nThank you for using my Citizen Database!!" << endl;
 	return 0;
 }
-
-

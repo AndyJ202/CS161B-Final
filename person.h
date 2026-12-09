@@ -17,5 +17,4 @@ struct PersonType
 //function prototypes
 void populatePersons(PersonType list[], int& count, const char fileName[]);
 void printPersons(const PersonType list[], int count);
-
-//add your function prototype here.
+bool addPerson(PersonType list[], int &count);
