@@ -13,13 +13,13 @@ int main()
 	char	   fileName[] = "persons.txt";
 
 	cout << "Welcome to my Citizen’s Database." << endl;
-	cout << "\nHere is your list so far:" << endl;
+	cout << "\nHere is your list so far:\n" << endl;
 
 	populatePersons(list, count, fileName);
 	printPersons(list, count);
 
 	if(addPerson(list, count) == true) {
-		cout << "\nAfter adding a person, the list is:" << endl;
+		cout << "\nAfter adding a person, the list is:\n" << endl;
 		printPersons(list, count);
 	}
 	cout << "\nThank you for using my Citizen Database!!" << endl;

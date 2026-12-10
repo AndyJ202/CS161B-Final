@@ -6,6 +6,8 @@
 using namespace std;
 
 const int MAX_CHAR = 101;
+const int MAX_AGE = 100;
+const int MIN_AGE = 1;
 
 struct PersonType
 {

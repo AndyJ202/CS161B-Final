@@ -70,8 +70,8 @@ bool addPerson(PersonType list[], int &count) {
 
         cout << "Enter your age: " << endl;
         cin >> aPerson.age;
-        while(!cin || (aPerson.age < 1 || aPerson.age > 100)) {
-            cout << "\nInvalid age! Valid input is between 1-100 years! Please try again!!!" << endl;
+        while(!cin || (aPerson.age < MIN_AGE || aPerson.age > MAX_AGE)) {
+            cout << "\nInvalid age! Valid input is between " << MIN_AGE << "-" << MAX_AGE << " years! Please try again!!!" << endl;
             cin.clear();
             cin.ignore(100, '\n');
             cin >> aPerson.age;
